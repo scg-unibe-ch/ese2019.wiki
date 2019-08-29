@@ -1,7 +1,7 @@
 # Milestone 1
 
 * Get to know and learn the technologies
-* CRUD (Create Read Update Delete) operations for service creation: your team must create the first feature for your project where services (**at least one!**) such as event venues, catering offers, or offers from photographers can be created, updated, viewed and deleted. If you decide to first target only one of the service let's say Event venues, then keep in mind that while modeling your logic such as with UML diagrams, that in the future adding different types of services should be easy (Think of generalization and specialization). 
+* CRUD (Create Read Update Delete) operations for service creation: your team must create the first feature for your project where services (**at least one!**) such as event venues, catering offers, or offers from photographers can be created, updated, viewed and deleted. If you decide to first target only one of the services, let's say, Event venues, then keep in mind that while modeling your app logic such as with UML diagrams, it should be easy to add different types of services in the future (think of generalization and specialization). 
 Each service offer will have an id, title, description, and other necessary details such as photos of the venue or menu offerings from the caterers, etc. Be innovative to add any extra properties to each service type. 
 
 Once you are done with these requirements, we expect to see as deliverables a git tag for milestone 1 (this also applied to other milestones), some kind of requirements specification for what you have done (SRS, user stories, use cases, scenarios, etc.), and working software with service offers (CRUD operations). 
