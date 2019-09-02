@@ -1,6 +1,6 @@
 ##  Technologies
 
-The hybrid application will be built as a REST API serving JSON data, and an independent frontend that consumes and displays JSON data. For the frontend of the application, we will be using [Ionic](https://ionicframework.com/) version 4. For the REST API backend, we will be using [Express](https://expressjs.com/). A project scaffolding for the project and how to use it can be found [here](https://github.com/JoelNiklaus/ESE-2019-Scaffolding/blob/master/README.md).
+The hybrid application will be built as a REST API serving JSON data, and an independent frontend that consumes and displays JSON data. For the frontend of the application, we will be using [Ionic](https://ionicframework.com/) version 4. For the REST API backend, we will be using [Express](https://expressjs.com/). A project scaffolding for the project and how to use it can be found [here](https://github.com/JoelNiklaus/ESE-2019-Scaffolding).
 
 # Useful tutorials
 
