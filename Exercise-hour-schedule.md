@@ -1,19 +1,19 @@
 | Week | Date | Exercise Hour Activity | Miscellaneous | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 18&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants: Introduction to Project, repo, and Piazza, [Introduction to HTML CSS](http://patrickhodel.ch/ese2019/presentation.html), Hand on practice |  | |
-| 2 | 25&#x2011;Sep&#x2011;18 | [Brief Introduction to Web development](../blob/master/presentations/ESE2019-Web-Development-Introduction.pdf), [Introduction to Angular and Ionic](../blob/master/presentations/ESE2019-Angular-Ionic-Introduction.pdf), Introduction to Scaffolding, Milestone 1 introduction | | |
-| 3 | 02&#x2011;Oct&#x2011;18 | Meetings | Requirements discussion |  [Milestone 1](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
-| 4 | 9&#x2011;Oct&#x2011;18 | Meetings |  |  |
-| 5 | 16&#x2011;Oct&#x2011;18 | Meetings | | |
-| 6 | 23&#x2011;Oct&#x2011;18 | Meetings | Milestone 1 ends, requirements discussion | [Milestone 2](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)
-| 7 | 30&#x2011;Nov&#x2011;18 | Meetings | | |
-| 8 | 06&#x2011;Nov&#x2011;18 | Meetings |  |  |
-| 9 | 13&#x2011;Nov&#x2011;18 | Meetings | Milestone 2 ends, requirements discussion| [Milestone 3](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
-| 10 | 20&#x2011;Nov&#x2011;18 | Meetings |  |  |
-| 11 | 27&#x2011;Nov&#x2011;18 | Meetings | | |
-| 12 | 04&#x2011;Dec&#x2011;18 | Meetings | Milestone 3 ends | |
-| 13 | 11&#x2011;Dec&#x2011;18 | Project presentations | | | |
-| 14 | 18&#x2011;Dec&#x2011;18 | Project presentations | | |
+| 1 | 18&#x2011;Sep&#x2011;19 | Introductory presentations by student assistants: Introduction to Project, repo, and Piazza, [Introduction to HTML CSS](http://patrickhodel.ch/ese2019/presentation.html), Hand on practice |  | |
+| 2 | 25&#x2011;Sep&#x2011;19 | [Brief Introduction to Web development](../blob/master/presentations/ESE2019-Web-Development-Introduction.pdf), [Introduction to Angular and Ionic](../blob/master/presentations/ESE2019-Angular-Ionic-Introduction.pdf), Introduction to Scaffolding, Milestone 1 introduction | | |
+| 3 | 02&#x2011;Oct&#x2011;19 | Meetings | Requirements discussion |  [Milestone 1](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
+| 4 | 9&#x2011;Oct&#x2011;19 | Meetings |  |  |
+| 5 | 16&#x2011;Oct&#x2011;19 | Meetings | | |
+| 6 | 23&#x2011;Oct&#x2011;19 | Meetings | Milestone 1 ends, requirements discussion | [Milestone 2](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)
+| 7 | 30&#x2011;Oct&#x2011;19 | Meetings | | |
+| 8 | 06&#x2011;Nov&#x2011;19 | Meetings |  |  |
+| 9 | 13&#x2011;Nov&#x2011;19 | Meetings | Milestone 2 ends, requirements discussion| [Milestone 3](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
+| 10 | 20&#x2011;Nov&#x2011;19 | Meetings |  |  |
+| 11 | 27&#x2011;Nov&#x2011;19 | Meetings | | |
+| 12 | 04&#x2011;Dec&#x2011;19 | Meetings | Milestone 3 ends | |
+| 13 | 11&#x2011;Dec&#x2011;19 | Project presentations | | | |
+| 14 | 18&#x2011;Dec&#x2011;19 | Project presentations | | |
 
 ## A consolidated list of project deliverables 
 1. Project README
