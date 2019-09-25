@@ -1,7 +1,7 @@
 | Week | Date | Exercise Hour Activity | Miscellaneous | Project State |
 | ---: | --- | --- | --- | --- |
 | 1 | 18&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants: Introduction to Project, repo, and Piazza, [Introduction to HTML CSS](http://patrickhodel.ch/ese2019/presentation.html), Hand on practice |  | |
-| 2 | 25&#x2011;Sep&#x2011;18 | [Brief Introduction to Web development](../blob/master/presentations/ESE2019-Web-Development-Introduction.pdf), [Introduction to Angular and Ionic](../blob/master/presentations/ESE2019-Angular-Ionic-Introduction.pdf), Introduction to Scaffolding | | |
+| 2 | 25&#x2011;Sep&#x2011;18 | [Brief Introduction to Web development](../blob/master/presentations/ESE2019-Web-Development-Introduction.pdf), [Introduction to Angular and Ionic](../blob/master/presentations/ESE2019-Angular-Ionic-Introduction.pdf), Introduction to Scaffolding, Milestone 1 introduction | | |
 | 3 | 02&#x2011;Oct&#x2011;18 | Meetings | | |
 | 4 | 9&#x2011;Oct&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks | [Milestone 1](https://github.com/scg-unibe-ch/ese2018/wiki/Milestones) |
 | 5 | 16&#x2011;Oct&#x2011;18 | Meetings | | |
