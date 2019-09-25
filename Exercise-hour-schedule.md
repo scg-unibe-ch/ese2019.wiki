@@ -5,11 +5,11 @@
 | 3 | 02&#x2011;Oct&#x2011;18 | Meetings | Requirements discussion |  [Milestone 1](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
 | 4 | 9&#x2011;Oct&#x2011;18 | Meetings |  |  |
 | 5 | 16&#x2011;Oct&#x2011;18 | Meetings | | |
-| 6 | 23&#x2011;Oct&#x2011;18 | Meetings | |
+| 6 | 23&#x2011;Oct&#x2011;18 | Meetings | Milestone 1 ends, requirements discussion | [Milestone 2] (https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)
 | 7 | 30&#x2011;Nov&#x2011;18 | Meetings | | |
 | 8 | 06&#x2011;Nov&#x2011;18 | Meetings |  |  |
 | 9 | 13&#x2011;Nov&#x2011;18 | Meetings | | |
-| 10 | 20&#x2011;Nov&#x2011;18 | Meetings | | |
+| 10 | 20&#x2011;Nov&#x2011;18 | Meetings | Milestone 2 ends, requirements discussion | [Milestone 3] (https://github.com/scg-unibe-ch/ese2019/wiki/Milestones) |
 | 11 | 27&#x2011;Nov&#x2011;18 | Meetings | | |
 | 12 | 04&#x2011;Dec&#x2011;18 | Meetings | | |
 | 13 | 11&#x2011;Dec&#x2011;18 | Project presentations | | | |
