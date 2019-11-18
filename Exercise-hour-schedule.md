@@ -10,15 +10,16 @@
 | 8 | 06&#x2011;Nov&#x2011;19 | Meetings |  |  |
 | 9 | 13&#x2011;Nov&#x2011;19 | Meetings | Biweekly progress report, Milestone 2 ends, requirements discussion| [Milestone 3](https://github.com/scg-unibe-ch/ese2019/wiki/Milestones)|
 | 10 | 20&#x2011;Nov&#x2011;19 | Meetings |  |  |
-| 11 | 27&#x2011;Nov&#x2011;19 | Meetings | Biweekly progress report | |
+| 11 | 27&#x2011;Nov&#x2011;19 | Usability Tests | Biweekly progress report | |
 | 12 | 04&#x2011;Dec&#x2011;19 | Meetings | Milestone 3 ends | |
-| 13 | 11&#x2011;Dec&#x2011;19 | Project presentations | | | |
+| 13 | 11&#x2011;Dec&#x2011;19 | Project presentations | Code Freeze on Dec 10 | | |
 | 14 | 18&#x2011;Dec&#x2011;19 | Project presentations | | |
 
 ## A consolidated list of project deliverables 
 1. Project README
-2. Some sort of project documentation: SRS, backlog, sprint schedule
+2. Some sort of project documentation: SRS, backlog OR sprint schedule
 3. Biweekly report about biggest challenges and risks, and learning outcomes
 4. Git tags for milestones
 6. Final presentation
 7. Final software
+8. Document for usability test, containing preparation, execution, documentation, interpretation of results
